@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Merge PDFs Banner" width="100%\" />
-
 # 📎 Merge PDFs
 
 Um script Python **simples, limpo e amigável para iniciantes** que junta dois arquivos PDF em um só.
